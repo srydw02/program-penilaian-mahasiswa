@@ -28,12 +28,13 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
 
 // 4. PERCABANGAN ALUR: ADA ERROR vs SUKSES
 if (count($errors) > 0) {
-    // --- ALUR ERROR ---
-    $pageTitle = 'Validasi Gagal';
+    // --- ALUR ERROR (MODAL) ---
+    // User TIDAK diarahkan ke halaman error baru.
+    // Mereka tetap di form, tapi kita kirim sinyal untuk membuka modal.
+    $pageTitle = 'Form Penilaian'; 
+    $showModal = true; // Sinyal untuk form.view.php agar membuka modal
+    
     require_once __DIR__ . '/../views/layout-header.php';
-    require_once __DIR__ . '/../views/error.view.php';
-    // Tampilkan form lagi di bawah pesan error agar user bisa langsung perbaiki
-    // (Sticky form: input lama otomatis terisi dari variabel $old)
     require_once __DIR__ . '/../views/form.view.php';
     require_once __DIR__ . '/../views/layout-footer.php';
     exit;

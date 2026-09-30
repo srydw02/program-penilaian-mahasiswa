@@ -136,3 +136,6 @@ $errors = $errors ?? [];
 
   </form>
 </section>
+
+<!-- PANGGIL MODAL ERROR DI SINI -->
+<?php require_once __DIR__ . '/error.view.php'; ?>
