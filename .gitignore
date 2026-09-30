@@ -1,0 +1,19 @@
+# ==========================
+# OS & Editor Junk Files
+# ==========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ==========================
+# PHP & Dependency Junk
+# ==========================
+composer.phar
+vendor/
+node_modules/
+*.log
+.env
