@@ -27,11 +27,8 @@ $basePath = $basePath ?? rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_N
 
   <!-- ============ FOOTER BRUTALISM ============ -->
   <footer class="footer" role="contentinfo">
-    <!-- Kutipan diambil dari slide materi sebagai signature tugas -->
-    <div class="footer__quote">&ldquo;CODE TODAY, BETTER TOMORROW&rdquo;</div>
     <div class="footer__meta">
-      <span><?= e(APP_NAME) ?> &mdash; <?= e(APP_TAGLINE) ?></span>
-      <span>PHP MURNI &bull; METHOD POST &bull; NO FRAMEWORK</span>
+      <span><?= e(APP_NAME) ?></span>
     </div>
   </footer>
 

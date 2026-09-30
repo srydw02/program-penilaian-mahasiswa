@@ -16,15 +16,9 @@ $errors = $errors ?? [];
 ?>
 
 <section class="card form-card">
-  <!-- Stiker identitas tugas (aksen brutalism) -->
-  <div class="sticker">TUGAS 02</div>
-
+    
   <header class="form-header">
-    <h1>Form Penilaian<br>Mahasiswa</h1>
-    <p class="lead">
-      Masukkan data nilai untuk menghitung <span class="mark">Nilai Akhir</span>,
-      Grade, dan Status Kelulusan secara otomatis.
-    </p>
+    <h1>Form Penilaian Mahasiswa</h1>
   </header>
 
   <!-- FORM INPUT -->

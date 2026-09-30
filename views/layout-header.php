@@ -44,7 +44,6 @@ $pageTitle = $pageTitle ?? 'Form Penilaian';
   <!-- Topbar identitas: strip hitam tebal khas brutalism -->
   <header class="topbar" role="banner">
     <span class="topbar__brand"><?= e(APP_NAME) ?></span>
-    <span class="topbar__meta"><?= e(APP_TAGLINE) ?></span>
   </header>
 
   <!-- Kontainer utama halaman.
